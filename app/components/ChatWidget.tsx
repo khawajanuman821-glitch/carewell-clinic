@@ -43,13 +43,13 @@ export default function ChatWidget() {
       <button
         onClick={() => setOpen(!open)}
         aria-label="Open chat"
-        className="fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-teal-600 text-3xl text-white shadow-xl hover:bg-teal-700"
+        className="fixed bottom-20 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-teal-600 text-3xl text-white shadow-xl hover:bg-teal-700"
       >
         {open ? "✕" : "💬"}
       </button>
 
       {open && (
-        <div className="fixed bottom-28 right-6 z-50 flex h-[480px] w-[350px] max-w-[90vw] flex-col overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-slate-200">
+        <div className="fixed bottom-40 right-6 z-50 flex h-[480px] w-[350px] max-w-[90vw] flex-col overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-slate-200">
           <div className="bg-teal-600 px-5 py-4 text-white">
             <p className="font-bold">CareWell Assistant</p>
             <p className="text-xs text-teal-100">Ask about doctors, timings and booking</p>
